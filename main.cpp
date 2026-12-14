@@ -35,12 +35,20 @@ int main() {
             case 1:
                 cout << "Введите диагонали d1 и d2 (в см): ";
                 cin >> d1 >> d2;
-                cout << "Площадь ромба S = " << rhombusAreaDiag(d1, d2) << " см²\n";
+                if (d1 <= 0 || d2 <= 0) {
+                    cout << "Ошибка: диагонали должны быть положительными.\n";
+                } else {
+                    cout << "Площадь ромба S = " << rhombusAreaDiag(d1, d2) << " см²\n";
+                }
                 break;
             case 2:
                 cout << "Введите сторону a (в см): ";
                 cin >> a;
-                cout << "Периметр ромба P = " << rhombusPerimeter(a) << " см\n";
+                if (a <= 0) {
+                    cout << "Ошибка: сторона должна быть положительной.\n";
+                } else {
+                    cout << "Периметр ромба P = " << rhombusPerimeter(a) << " см\n";
+                }
                 break;
             case 0:
                 cout << "Работа завершена.\n";
