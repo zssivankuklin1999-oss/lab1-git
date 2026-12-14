@@ -20,6 +20,9 @@ int main() {
     int choice;
     double d1, d2, a;
 
+    cout << "Лабораторная работа № 1. Расчёты для ромба (вариант 10)\n";
+    cout << "Все линейные размеры вводятся в сантиметрах.\n";
+
     do {
         cout << "\n=== Вариант 10: расчёты для ромба ===\n";
         cout << "1. Площадь по диагоналям\n";
@@ -30,14 +33,14 @@ int main() {
 
         switch (choice) {
             case 1:
-                cout << "Введите диагонали d1 и d2: ";
+                cout << "Введите диагонали d1 и d2 (в см): ";
                 cin >> d1 >> d2;
-                cout << "Площадь = " << rhombusAreaDiag(d1, d2) << "\n";
+                cout << "Площадь ромба S = " << rhombusAreaDiag(d1, d2) << " см²\n";
                 break;
             case 2:
-                cout << "Введите сторону a: ";
+                cout << "Введите сторону a (в см): ";
                 cin >> a;
-                cout << "Периметр = " << rhombusPerimeter(a) << "\n";
+                cout << "Периметр ромба P = " << rhombusPerimeter(a) << " см\n";
                 break;
             case 0:
                 cout << "Работа завершена.\n";
